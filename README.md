@@ -17,10 +17,10 @@ No files or programs, just console and commands!
 ### <h3 align="center"><img width=20px src="https://i.ibb.co/jDhhyDF/mark.png"> Important</h3>
 
 <https://github.com/eksime/VDesk> ⭐ 679 | 🐛 51 | 🌐 C# | 📅 2023-11-17 <br>
-Check system file: <https://winbindex.m417z.com> <br> <img width=20px src="https://i.ibb.co/M6ZdQqL/terminal.png"> NT/SYSTEM console: <https://github.com/gerardog/gsudo> ⭐ 6,081 | 🐛 52 | 🌐 C# | 📅 2026-08-12 <br> <img width=20px src="https://i.ibb.co/1XW0LcH/AppInstaller.png"> AppInstaller & MSIXbundle (WinGet) <https://apps.microsoft.com/store/detail/9NBLGGH4NNS1> <br> <img width=20px src="https://i.ibb.co/X3951pZ/Face.png"> Microsoft Emoji: <https://github.com/microsoft/fluentui-emoji> ⭐ 10,237 | 🐛 113 | 🌐 Python | 📅 2026-08-24 <br>
+Check system file: <https://winbindex.m417z.com> <br> <img width=20px src="https://i.ibb.co/M6ZdQqL/terminal.png"> NT/SYSTEM console: <https://github.com/gerardog/gsudo> ⭐ 6,082 | 🐛 52 | 🌐 C# | 📅 2026-08-12 <br> <img width=20px src="https://i.ibb.co/1XW0LcH/AppInstaller.png"> AppInstaller & MSIXbundle (WinGet) <https://apps.microsoft.com/store/detail/9NBLGGH4NNS1> <br> <img width=20px src="https://i.ibb.co/X3951pZ/Face.png"> Microsoft Emoji: <https://github.com/microsoft/fluentui-emoji> ⭐ 10,240 | 🐛 113 | 🌐 Python | 📅 2026-08-24 <br>
 <https://github.com/farag2/Utilities> ⭐ 746 | 🐛 0 | 🌐 PowerShell | 📅 2026-11-14
 
-[HACK: Password Brute Force](https://github.com/InfosecMatter/Minimalistic-offensive-security-tools) ⭐ 604 | 🐛 0 | 🌐 PowerShell | 📅 2021-10-26
+[HACK: Password Brute Force](https://github.com/InfosecMatter/Minimalistic-offensive-security-tools) ⭐ 605 | 🐛 0 | 🌐 PowerShell | 📅 2021-10-26
 
 ### <h3 align="center"><img width=25px src="https://i.ibb.co/YpmKpwn/defender.png"></img> Windows Defender</h3>
 
@@ -43,10 +43,10 @@ Disabling all windows update services: <https://github.com/WereDev/Wu10Man> ⚠�
 
 Custom Context Menu: <https://github.com/ikas-mc/ContextMenuForWindows11> ⭐ 2,945 | 🐛 24 | 🌐 C# | 📅 2026-11-02 <br>
 Windows Fixer: <https://github.com/99natmar99/Windows-11-Fixer> ⭐ 1,279 | 🐛 11 | 🌐 C# | 📅 2023-06-27 <br>
-Explorer Patcher (Old TaskBar): <https://github.com/valinet/ExplorerPatcher> ⭐ 34,384 | 🐛 388 | 🌐 C | 📅 2026-11-20 <br>
-<https://github.com/undergroundwires/privacy.sexy> ⭐ 6,187 | 🐛 251 | 🌐 TypeScript | 📅 2026-02-13 <br>
+Explorer Patcher (Old TaskBar): <https://github.com/valinet/ExplorerPatcher> ⭐ 34,391 | 🐛 389 | 🌐 C | 📅 2026-11-20 <br>
+<https://github.com/undergroundwires/privacy.sexy> ⭐ 6,186 | 🐛 251 | 🌐 TypeScript | 📅 2026-02-13 <br>
 <https://github.com/mikeroyal/Windows-11-Guide> ⭐ 1,780 | 🐛 12 | 🌐 C# | 📅 2025-06-27 <br>
-<https://github.com/xanderfrangos/twinkle-tray> ⭐ 9,384 | 🐛 629 | 🌐 JavaScript | 📅 2026-10-21 <br>
+<https://github.com/xanderfrangos/twinkle-tray> ⭐ 9,387 | 🐛 629 | 🌐 JavaScript | 📅 2026-10-21 <br>
 <https://www.sordum.org/14479/windows-11-classic-context-menu-v1-2/> <br>
 Manager context menu: <https://nilesoft.org> <br>
 <https://github.com/builtbybel/ThisIsWin11> ⚠️ Archived <br>
@@ -55,12 +55,12 @@ Manager context menu: <https://nilesoft.org> <br>
 ☠ OUTDATED! Old Start Menu: <https://github.com/bbmaster123/10SM> ⭐ 245 | 🐛 0 | 📅 2024-06-17 <br>
 🗄️ ARCHIVED! <https://github.com/Sycnex/Windows10Debloater> ⚠️ Archived <br>
 <https://github.com/Fs00/Win10BloatRemover> ⭐ 399 | 🐛 1 | 🌐 C# | 📅 2026-10-18 <br>
-<https://github.com/equk/windows> ⭐ 319 | 🐛 0 | 🌐 PowerShell | 📅 2024-11-19 <br>
+<https://github.com/equk/windows> ⭐ 318 | 🐛 0 | 🌐 PowerShell | 📅 2024-11-19 <br>
 <https://github.com/r33int/Windows10-Postinstall> ⭐ 208 | 🐛 0 | 🌐 PowerShell | 📅 2026-05-13 <br>
-<https://github.com/simeononsecurity/Windows-Optimize-Harden-Debloat> ⭐ 1,393 | 🐛 0 | 🌐 PowerShell | 📅 2025-04-25 <br>
+<https://github.com/simeononsecurity/Windows-Optimize-Harden-Debloat> ⭐ 1,394 | 🐛 0 | 🌐 PowerShell | 📅 2025-04-25 <br>
 <https://github.com/simeononsecurity/Windows-Optimize-Debloat> ⭐ 298 | 🐛 0 | 🌐 PowerShell | 📅 2024-12-21 <br>
-<https://github.com/ChrisTitusTech/winutil> ⭐ 66,460 | 🐛 40 | 🌐 PowerShell | 📅 2026-11-18 <br>
-<https://github.com/farag2/Sophia-Script-for-Windows> ⭐ 9,976 | 🐛 0 | 🌐 PowerShell | 📅 2026-11-20
+<https://github.com/ChrisTitusTech/winutil> ⭐ 66,520 | 🐛 45 | 🌐 PowerShell | 📅 2026-11-18 <br>
+<https://github.com/farag2/Sophia-Script-for-Windows> ⭐ 9,975 | 🐛 0 | 🌐 PowerShell | 📅 2026-11-20
 
 ### <h2 align="center"><img width=20px src="https://cdn-icons-png.flaticon.com/128/7425/7425907.png"> Personalization</h2>
 
@@ -437,7 +437,7 @@ reg add "HKEY_CLASSES_ROOT\Directory\Background\shell\vscode\command" /ve /d "\"
 
 Source: <https://admx.help/HKLM/Software/Policies>
 
-> ⚠ **Install before use [gsudo](https://github.com/gerardog/gsudo/releases/download/v1.3.0/gsudoSetup.msi) ⭐ 6,081 | 🐛 52 | 🌐 C# | 📅 2026-08-12!**
+> ⚠ **Install before use [gsudo](https://github.com/gerardog/gsudo/releases/download/v1.3.0/gsudoSetup.msi) ⭐ 6,082 | 🐛 52 | 🌐 C# | 📅 2026-08-12!**
 
 ```powershell
 gsudo -s powershell.exe
@@ -502,7 +502,7 @@ pause
 
 <details><summary><b><img width=20px src="https://site-iota-coral.vercel.app/icon/update.png"></img> Disable Windows Update</b></summary>
 
-> ⚠ **Install before use [gsudo](https://github.com/gerardog/gsudo/releases/download/v1.3.0/gsudoSetup.msi) ⭐ 6,081 | 🐛 52 | 🌐 C# | 📅 2026-08-12!**
+> ⚠ **Install before use [gsudo](https://github.com/gerardog/gsudo/releases/download/v1.3.0/gsudoSetup.msi) ⭐ 6,082 | 🐛 52 | 🌐 C# | 📅 2026-08-12!**
 
 ```powershell
 # Disable system upgrades to new versions (e.g. 22H2)
@@ -731,4 +731,4 @@ reg add "HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\St
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-21._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-22._
