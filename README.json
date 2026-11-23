@@ -111,7 +111,7 @@
             "open_issues": 0,
             "owner": "Digressive",
             "repo": "Remove-MS-Store-Apps",
-            "stars": 162,
+            "stars": 163,
             "topics": [
               "cleanup",
               "microsoft",
@@ -133,7 +133,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T19:29:57.085Z",
+    "last_updated": "2026-11-23T23:47:57.208Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌎 Windows 11 Settings, Tweaks, Scripts",
@@ -145,7 +145,7 @@
       "open_issues": 13,
       "owner": "awesome-windows11",
       "repo": "windows11",
-      "stars": 3621,
+      "stars": 3619,
       "topics": [
         "flighthub",
         "powershell",
