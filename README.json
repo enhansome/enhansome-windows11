@@ -81,7 +81,7 @@
             "language": "C#",
             "license": "GPL-3.0",
             "last_commit": "2021-05-30T06:03:17Z",
-            "open_issues": 82,
+            "open_issues": 83,
             "owner": "DavidXanatos",
             "repo": "wumgr",
             "stars": 1622,
@@ -133,7 +133,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T22:19:54.540Z",
+    "last_updated": "2026-11-25T21:36:35.331Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌎 Windows 11 Settings, Tweaks, Scripts",
@@ -142,10 +142,10 @@
       "language": "Batchfile",
       "license": "GPL-3.0",
       "last_commit": "2026-08-26T18:37:25Z",
-      "open_issues": 13,
+      "open_issues": 14,
       "owner": "awesome-windows11",
       "repo": "windows11",
-      "stars": 3620,
+      "stars": 3621,
       "topics": [
         "flighthub",
         "powershell",
