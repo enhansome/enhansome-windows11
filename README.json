@@ -133,7 +133,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:07:45.059Z",
+    "last_updated": "2026-11-28T19:55:39.682Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌎 Windows 11 Settings, Tweaks, Scripts",
@@ -145,7 +145,7 @@
       "open_issues": 14,
       "owner": "awesome-windows11",
       "repo": "windows11",
-      "stars": 3625,
+      "stars": 3624,
       "topics": [
         "flighthub",
         "powershell",

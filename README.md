@@ -41,12 +41,12 @@ Disabling all windows update services: <https://github.com/WereDev/Wu10Man> ⚠�
 
 ### <h3 align="center">🛠 Tweaks (Win11)</h3>
 
-Custom Context Menu: <https://github.com/ikas-mc/ContextMenuForWindows11> ⭐ 2,949 | 🐛 24 | 🌐 C# | 📅 2026-11-02 <br>
+Custom Context Menu: <https://github.com/ikas-mc/ContextMenuForWindows11> ⭐ 2,949 | 🐛 22 | 🌐 C# | 📅 2026-11-28 <br>
 Windows Fixer: <https://github.com/99natmar99/Windows-11-Fixer> ⭐ 1,279 | 🐛 11 | 🌐 C# | 📅 2023-06-27 <br>
-Explorer Patcher (Old TaskBar): <https://github.com/valinet/ExplorerPatcher> ⭐ 34,444 | 🐛 391 | 🌐 C | 📅 2026-11-20 <br>
-<https://github.com/undergroundwires/privacy.sexy> ⭐ 6,191 | 🐛 252 | 🌐 TypeScript | 📅 2026-02-13 <br>
-<https://github.com/mikeroyal/Windows-11-Guide> ⭐ 1,780 | 🐛 12 | 🌐 C# | 📅 2025-06-27 <br>
-<https://github.com/xanderfrangos/twinkle-tray> ⭐ 9,411 | 🐛 628 | 🌐 JavaScript | 📅 2026-11-25 <br>
+Explorer Patcher (Old TaskBar): <https://github.com/valinet/ExplorerPatcher> ⭐ 34,454 | 🐛 391 | 🌐 C | 📅 2026-11-20 <br>
+<https://github.com/undergroundwires/privacy.sexy> ⭐ 6,192 | 🐛 252 | 🌐 TypeScript | 📅 2026-02-13 <br>
+<https://github.com/mikeroyal/Windows-11-Guide> ⭐ 1,781 | 🐛 12 | 🌐 C# | 📅 2025-06-27 <br>
+<https://github.com/xanderfrangos/twinkle-tray> ⭐ 9,417 | 🐛 629 | 🌐 JavaScript | 📅 2026-11-25 <br>
 <https://www.sordum.org/14479/windows-11-classic-context-menu-v1-2/> <br>
 Manager context menu: <https://nilesoft.org> <br>
 <https://github.com/builtbybel/ThisIsWin11> ⚠️ Archived <br>
@@ -59,8 +59,8 @@ Manager context menu: <https://nilesoft.org> <br>
 <https://github.com/r33int/Windows10-Postinstall> ⭐ 208 | 🐛 0 | 🌐 PowerShell | 📅 2026-11-26 <br>
 <https://github.com/simeononsecurity/Windows-Optimize-Harden-Debloat> ⭐ 1,395 | 🐛 0 | 🌐 PowerShell | 📅 2025-04-25 <br>
 <https://github.com/simeononsecurity/Windows-Optimize-Debloat> ⭐ 299 | 🐛 0 | 🌐 PowerShell | 📅 2024-12-21 <br>
-<https://github.com/ChrisTitusTech/winutil> ⭐ 66,791 | 🐛 56 | 🌐 PowerShell | 📅 2026-11-23 <br>
-<https://github.com/farag2/Sophia-Script-for-Windows> ⭐ 9,991 | 🐛 0 | 🌐 PowerShell | 📅 2026-11-27
+<https://github.com/ChrisTitusTech/winutil> ⭐ 66,844 | 🐛 57 | 🌐 PowerShell | 📅 2026-11-23 <br>
+<https://github.com/farag2/Sophia-Script-for-Windows> ⭐ 9,995 | 🐛 0 | 🌐 PowerShell | 📅 2026-11-28
 
 ### <h2 align="center"><img width=20px src="https://cdn-icons-png.flaticon.com/128/7425/7425907.png"> Personalization</h2>
 
@@ -731,4 +731,4 @@ reg add "HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\St
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
