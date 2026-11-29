@@ -40,7 +40,7 @@
             "open_issues": 0,
             "owner": "InfosecMatter",
             "repo": "Minimalistic-offensive-security-tools",
-            "stars": 605,
+            "stars": 606,
             "topics": [
               "active-directory",
               "brute-force",
@@ -133,7 +133,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:55:39.682Z",
+    "last_updated": "2026-11-29T20:25:32.863Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌎 Windows 11 Settings, Tweaks, Scripts",
@@ -145,7 +145,7 @@
       "open_issues": 14,
       "owner": "awesome-windows11",
       "repo": "windows11",
-      "stars": 3624,
+      "stars": 3626,
       "topics": [
         "flighthub",
         "powershell",
